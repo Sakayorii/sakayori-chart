@@ -3,36 +3,168 @@
     "id": "VLPL4fGSI1pDJn6puJdseH2Rt9sMvt9E2M4i",
     "title": "Top 100 Global",
     "description": "The most played tracks globally this week.",
-    "thumbnail": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+    "category": "top"
   },
   {
     "id": "VLRDCLAK5uy_kmPRjHDrRBhidO2P0e7DKPT0mXkSPbVQ",
     "title": "Vietnam Top Songs",
-    "description": "Trending songs in Vietnam right now.",
-    "thumbnail": "https://i.ytimg.com/vi/qI3TZ7dKi5c/hqdefault.jpg"
+    "description": "Xu huong Viet Nam tuan nay.",
+    "thumbnail": "https://i.ytimg.com/vi/qI3TZ7dKi5c/hqdefault.jpg",
+    "category": "top"
+  },
+  {
+    "id": "VLRDCLAK5uy_nmT91n9cOTW6NKKZ_lP_nvC_XJyGSbBuA",
+    "title": "US Top Songs",
+    "description": "Trending in the United States.",
+    "thumbnail": "https://i.ytimg.com/vi/kTJczUoc26U/hqdefault.jpg",
+    "category": "top"
   },
   {
     "id": "VLRDCLAK5uy_kOpPMwAMox4eQIUGYP0e-xihhMHmYJ-n4",
     "title": "Japan Top Songs",
-    "description": "Trending songs in Japan right now.",
-    "thumbnail": "https://i.ytimg.com/vi/8iGknPiMaWI/hqdefault.jpg"
+    "description": "Trending in Japan right now.",
+    "thumbnail": "https://i.ytimg.com/vi/8iGknPiMaWI/hqdefault.jpg",
+    "category": "top"
   },
   {
     "id": "VLRDCLAK5uy_lMQXJA0aaEXGz7-a_4kf55xLqBzfmOio",
     "title": "K-Pop Hot 50",
     "description": "The hottest K-Pop tracks right now.",
-    "thumbnail": "https://i.ytimg.com/vi/CuklIb9d3fI/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/CuklIb9d3fI/hqdefault.jpg",
+    "category": "top"
   },
   {
-    "id": "VLRDCLAK5uy_nmT91n9cOTW6NKKZ_lP_nvC_XJyGSbBuA",
-    "title": "US Top Songs",
-    "description": "What's trending in the United States.",
-    "thumbnail": "https://i.ytimg.com/vi/kTJczUoc26U/hqdefault.jpg"
+    "id": "VLRDCLAK5uy_mHAEhOYBbVMEimzMJOEShFg9LTyJJxbWM",
+    "title": "UK Top Songs",
+    "description": "What's charting in the United Kingdom.",
+    "thumbnail": "https://i.ytimg.com/vi/bo_efYhYU2A/hqdefault.jpg",
+    "category": "top"
+  },
+  {
+    "id": "VLRDCLAK5uy_nlebDXLG6JYLCOlDxJRP6k54DxVwQDZQKU",
+    "title": "India Top Songs",
+    "description": "Most popular tracks in India.",
+    "thumbnail": "https://i.ytimg.com/vi/vTIIMJ9tUc8/hqdefault.jpg",
+    "category": "top"
+  },
+  {
+    "id": "VLRDCLAK5uy_n5KFzOklJEAj4JfadtVr_mXAHeg-bQCPlQ",
+    "title": "Brazil Top Songs",
+    "description": "What Brazil is listening to.",
+    "thumbnail": "https://i.ytimg.com/vi/TW9d8vYrVFQ/hqdefault.jpg",
+    "category": "top"
+  },
+  {
+    "id": "VLRDCLAK5uy_kerbK1AxDmmKW7DZP9BSDO49vp8t0GTNE",
+    "title": "France Top Songs",
+    "description": "Les hits en France.",
+    "thumbnail": "https://i.ytimg.com/vi/K5KAc5CoCuk/hqdefault.jpg",
+    "category": "top"
+  },
+  {
+    "id": "VLRDCLAK5uy_mICamXdeGkJOFSMpE67RjETSY_okaIqFs",
+    "title": "Germany Top Songs",
+    "description": "Top Hits aus Deutschland.",
+    "thumbnail": "https://i.ytimg.com/vi/rEGOihjqO9w/hqdefault.jpg",
+    "category": "top"
   },
   {
     "id": "VLRDCLAK5uy_n9c_7uGJFNVvntMiypkDR3SjpUCrOUH4I",
     "title": "Chill Vibes",
     "description": "Relax with the best chill music.",
-    "thumbnail": "https://i.ytimg.com/vi/5qap5aO4i9A/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/5qap5aO4i9A/hqdefault.jpg",
+    "category": "mood"
+  },
+  {
+    "id": "VLRDCLAK5uy_kMm17FPV1wBFQMOGHJHJRLGh1r63WoXQ4",
+    "title": "Feel Good",
+    "description": "Songs to boost your mood.",
+    "thumbnail": "https://i.ytimg.com/vi/ru0K8uYEZWw/hqdefault.jpg",
+    "category": "mood"
+  },
+  {
+    "id": "VLRDCLAK5uy_lLMBCalSCaQhYSQYFLKOu-8BBzMIzkm8Y",
+    "title": "Focus",
+    "description": "Deep focus and concentration music.",
+    "thumbnail": "https://i.ytimg.com/vi/jfKfPfyJRdk/hqdefault.jpg",
+    "category": "mood"
+  },
+  {
+    "id": "VLRDCLAK5uy_mq55dJPUTNOFuCdW-sNLYD4vlkEIULiE4",
+    "title": "Workout",
+    "description": "High energy tracks for your workout.",
+    "thumbnail": "https://i.ytimg.com/vi/gCYcHz2k5x0/hqdefault.jpg",
+    "category": "mood"
+  },
+  {
+    "id": "VLRDCLAK5uy_kJ4JI1tHoSKgGDwDW_GYcUNpQIoKQznsc",
+    "title": "Sleep",
+    "description": "Calm and ambient sounds for sleep.",
+    "thumbnail": "https://i.ytimg.com/vi/1ZYbU82GVz4/hqdefault.jpg",
+    "category": "mood"
+  },
+  {
+    "id": "VLRDCLAK5uy_l2aYb5BI5cFpVCLEEuXlicC-VYejsCg9bg",
+    "title": "Romance",
+    "description": "Love songs and romantic vibes.",
+    "thumbnail": "https://i.ytimg.com/vi/450p7goxZqg/hqdefault.jpg",
+    "category": "mood"
+  },
+  {
+    "id": "VLRDCLAK5uy_lUPdGOPz4Gq4AyGpjN_qUF5x5hBnEj-SA",
+    "title": "Pop Hits",
+    "description": "Today's biggest pop songs.",
+    "thumbnail": "https://i.ytimg.com/vi/pRpeEdMmmQ0/hqdefault.jpg",
+    "category": "genre"
+  },
+  {
+    "id": "VLRDCLAK5uy_nMRmZskbMGj6HDitdFl_kvGSvxMu-0JLo",
+    "title": "Hip Hop",
+    "description": "Latest hip hop and rap.",
+    "thumbnail": "https://i.ytimg.com/vi/QYh6mYIJG2Y/hqdefault.jpg",
+    "category": "genre"
+  },
+  {
+    "id": "VLRDCLAK5uy_mp-NXEbBa4VFmxPVMudN89ZCn0-FH42-7w",
+    "title": "R&B",
+    "description": "Smooth R&B and soul.",
+    "thumbnail": "https://i.ytimg.com/vi/450p7goxZqg/hqdefault.jpg",
+    "category": "genre"
+  },
+  {
+    "id": "VLRDCLAK5uy_mfMRvMgU-s_jTIk-2P-3rP7F8JvSGkYLk",
+    "title": "Rock Classics",
+    "description": "Legendary rock tracks.",
+    "thumbnail": "https://i.ytimg.com/vi/fJ9rUzIMcZQ/hqdefault.jpg",
+    "category": "genre"
+  },
+  {
+    "id": "VLRDCLAK5uy_l4sCwxeDlBh1gjJ-G7mTWbAkDVN9nzOCJc",
+    "title": "Electronic / Dance",
+    "description": "EDM, house, techno, and more.",
+    "thumbnail": "https://i.ytimg.com/vi/HAIDqt2aUek/hqdefault.jpg",
+    "category": "genre"
+  },
+  {
+    "id": "VLRDCLAK5uy_mXMg9jBMQ44iMDw_V55wSGb8BELHjDOK4",
+    "title": "Anime",
+    "description": "Openings, endings, and OSTs.",
+    "thumbnail": "https://i.ytimg.com/vi/7aMOurgDB-o/hqdefault.jpg",
+    "category": "genre"
+  },
+  {
+    "id": "VLRDCLAK5uy_nNmdaJrdKU-YfWLqCbB_gChHXTmZ1EI_l8",
+    "title": "V-Pop",
+    "description": "Vietnamese pop music.",
+    "thumbnail": "https://i.ytimg.com/vi/knW7-x7Y7RE/hqdefault.jpg",
+    "category": "genre"
+  },
+  {
+    "id": "VLRDCLAK5uy_njCxmijKpSjIjFbB3iFCOGSB5q8WJxA-NU",
+    "title": "Latin Hits",
+    "description": "Reggaeton, bachata, and Latin pop.",
+    "thumbnail": "https://i.ytimg.com/vi/kJQP7kiw5Fk/hqdefault.jpg",
+    "category": "genre"
   }
 ]
